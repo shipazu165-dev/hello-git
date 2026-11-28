@@ -20,7 +20,7 @@ Windows, PowerShell 7.6.10, Git for Windows 2.56.0, OpenSSH for Windows 9.5p1, G
 
 ### 1. Подготовка локального репозитория
 
-Проверил наличие Git и OpenSSH командами `git --version` и `ssh -V`. Использовал существующие настройки автора Git. Создал папку `hello-git`, инициализировал ветку `main` и добавил в `README.md` название и описание учебного проекта.
+Проверил наличие Git и OpenSSH командами `git --version` и `ssh -V`. Создал папку `hello-git`, инициализировал ветку `main` и добавил в `README.md` название и описание учебного проекта.
 
 ```powershell
 git init -b main
