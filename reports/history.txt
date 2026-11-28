@@ -1,0 +1,21 @@
+* fd677bf (HEAD -> main, origin/release/final, origin/main, origin/feature/third, release/final, feature/third) feat: add third feature
+* 29c385f feat: add second feature
+* addfd80 feat: add first feature
+* 25315c3 feat: add corrected feature
+| * 6f345bf (origin/release/v1.0, release/v1.0) chore(release): bump version to 1.0.0
+|/  
+| * be9702a (origin/feature/database, feature/database) feat(db): add database configuration
+|/  
+* b87b227 fix(db): set MySQL as default database
+*   6bf365e merge: resolve conflict between payment and notifications
+|\  
+| * 5289a89 (origin/feature/notifications) feat(notifications): add notification system
+* |   bc9885d Merge branch feature/payment
+|\ \  
+| |/  
+|/|   
+| * 76a9d9f (origin/feature/payment) feat(payment): add payment and history features
+|/  
+* b164b43 feat: add features.txt with core features
+* 4a42153 chore: add .gitignore
+* 473ca86 feat: add README.md with project description

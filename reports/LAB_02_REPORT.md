@@ -71,7 +71,7 @@ git log --oneline --graph --decorate --all
 * 6bf365e merge: resolve conflict between payment and notifications
 ```
 
-Полный граф и исходное сравнение сохранены в учебной папке `lab02-evidence` в файлах `history.txt` и [diff.txt](diff.txt).
+Полный граф и исходное сравнение сохранены в учебной папке `lab02-evidence` в файлах [history.txt](history.txt) и [diff.txt](diff.txt).
 
 ## Контрольные вопросы
 
